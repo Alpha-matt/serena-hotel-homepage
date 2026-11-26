@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #FFFFF0;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #800020;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 3px solid #C9A84C;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.navbar img {
+    height: 50px;
+    width: auto;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #FFFFF0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: #C9A84C;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 500px;
+    background: url('hero-serena.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 20px;
+    color: #FFFFF0;
+}
+
+.hero-content h1 {
+    font-size: 44px;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.btn-gold {
+    display: inline-block;
+    background-color: #C9A84C;
+    color: #800020;
+    padding: 14px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    border: 2px solid #C9A84C;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: #800020;
+    color: #FFFFF0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #800020;
+    font-size: 32px;
+    margin-bottom: 35px;
+    border-bottom: 2px solid #C9A84C;
+    padding-bottom: 10px;
+}
+
+.rooms-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.room-card {
+    flex: 0 0 calc(50% - 15px);
+    background-color: #ffffff;
+    border: 1px solid #e0d8c3;
+    border-top: 5px solid #800020;
+    border-radius: 6px;
+    padding: 28px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.room-card h3 {
+    color: #800020;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.room-price {
+    color: #9e7e28;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.room-card p {
+    color: #444444;
+    font-size: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #e0d8c3;
+}
+
+th:first-child, td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+thead th {
+    background-color: #800020;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fdfbf2;
+}
+
+.check {
+    color: #1e7e34;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.cross {
+    color: #c82333;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.booking-anchor {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f7f3e3;
+    border-top: 2px solid #C9A84C;
+    margin-top: 60px;
+}
+
+.booking-anchor h2 {
+    color: #800020;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #800020;
+    color: #FFFFF0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
